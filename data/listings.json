@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-03",
  "places": {
   "kavala": {
    "bg": "Кавала",
@@ -15271,7 +15271,7 @@
     "de": "Marina Cape",
     "es": "Marina Cape"
    },
-   "price": 66500,
+   "price": 65000,
    "area": 53,
    "plot": null,
    "bedrooms": 0,
@@ -16302,83 +16302,6 @@
     "en": "A 63 m² one-bedroom flat on floor 5 in Avalon, Sunny Beach. 400 m to the sea. Maintenance €9/m² a year. Act 16 — the building is officially completed. Suits living in, holidays or letting. Code: ROMAN",
     "de": "2-Zimmer-Wohnung mit 63 m² im 5. Stock in der Anlage Avalon, Sonnenstrand. 400 m zum Meer. Hausgebühr 9 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Zum Wohnen, für Urlaub oder Vermietung. Code: ROMAN",
     "es": "Piso de 1 dormitorio de 63 m² en la 5.ª planta en el complejo Avalon, Sunny Beach. A 400 m del mar. Cuota 9 €/m² al año. Acta 16: el edificio está terminado y legalizado. Para vivir, veranear o alquilar. Código: ROMAN"
-   },
-   "feat": {
-    "bg": [
-     "400 м до морето",
-     "Акт 16"
-    ],
-    "ru": [
-     "400 м до моря",
-     "Акт 16"
-    ],
-    "en": [
-     "400 m to the sea",
-     "Act 16"
-    ],
-    "de": [
-     "400 m zum Meer",
-     "Akt 16"
-    ],
-    "es": [
-     "A 400 m del mar",
-     "Acta 16"
-    ]
-   }
-  },
-  {
-   "code": 810036,
-   "slug": "sunny-beach-apt-810036",
-   "country": "bg",
-   "source": "partner",
-   "type": "apt",
-   "deal": "sale",
-   "status": "sale",
-   "featured": false,
-   "place": "sunny_beach",
-   "district": {
-    "bg": "Какао Бийч",
-    "ru": "Какао Бич",
-    "en": "Cacao Beach",
-    "de": "Cacao Beach",
-    "es": "Cacao Beach"
-   },
-   "price": 85000,
-   "area": 62,
-   "plot": null,
-   "bedrooms": 1,
-   "bathrooms": null,
-   "floor": "5",
-   "sea": 400,
-   "furnished": null,
-   "lift": null,
-   "url": null,
-   "drive": "1un9hCubcmF7zJqqNoJzYEAEK8WSySuur",
-   "photos": [
-    "https://lh3.googleusercontent.com/d/1a5Y1YfF0m220kGugSzvEEO_MlNFBbyqO=w1600",
-    "https://lh3.googleusercontent.com/d/1K__t620ZWV022DC8W1DYs8988HS9r5lb=w1600",
-    "https://lh3.googleusercontent.com/d/1w7FgVzJZjiw8nJ_k7TvjpvdrJKEBjG_4=w1600",
-    "https://lh3.googleusercontent.com/d/1EDNa8oRkpQXngRQOyLnVyDLuybJjbDCL=w1600",
-    "https://lh3.googleusercontent.com/d/1s-PigDZsHxyg4XoVCgsE5qDwu9xVYOW_=w1600",
-    "https://lh3.googleusercontent.com/d/1Hu7db1XmlGIPetWGtZRtsCMpC85AwIsd=w1600",
-    "https://lh3.googleusercontent.com/d/1r8VBjS50Srsm6taNBE07CKrPQLMwA8hh=w1600",
-    "https://lh3.googleusercontent.com/d/1tP60MxpHZfcv8i0Em9-A3jVb3MBTfbgA=w1600",
-    "https://lh3.googleusercontent.com/d/1_UW8YD91hxDsmpqfrO61joGjN6JwnEPE=w1600",
-    "https://lh3.googleusercontent.com/d/1lRNmwoDMUH4NF9_Vn2cpKeTxk9MbhTrn=w1600"
-   ],
-   "title": {
-    "bg": "Апартамент с 1 спалня 62 м², Поло Резорт, Слънчев бряг",
-    "ru": "Квартира с 1 спальней 62 м², Поло Резорт, Солнечный берег",
-    "en": "One-bedroom flat, 62 m², Polo Resort, Sunny Beach",
-    "de": "2-Zimmer-Wohnung, 62 m², Polo Resort, Sonnenstrand",
-    "es": "Piso de 1 dormitorio, 62 m², Polo Resort, Sunny Beach"
-   },
-   "desc": {
-    "bg": "Апартамент с 1 спалня от 62 м² на 5-и етаж в комплекс Поло Резорт, Какао Бийч, Слънчев бряг. 400 м до морето. Такса поддръжка 10 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Подходящ за живеене, почивка или отдаване под наем. Код: ROMAN",
-    "ru": "Квартира с 1 спальней площадью 62 м² на 5-м этаже в комплексе «Поло Резорт», Какао Бич, Солнечный берег. 400 м до моря. Обслуживание 10 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Подойдёт для жизни, отдыха или сдачи в аренду. Код: ROMAN",
-    "en": "A 62 m² one-bedroom flat on floor 5 in Polo Resort, Cacao Beach, Sunny Beach. 400 m to the sea. Maintenance €10/m² a year. Act 16 — the building is officially completed. Suits living in, holidays or letting. Code: ROMAN",
-    "de": "2-Zimmer-Wohnung mit 62 m² im 5. Stock in der Anlage Polo Resort, Cacao Beach, Sonnenstrand. 400 m zum Meer. Hausgebühr 10 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Zum Wohnen, für Urlaub oder Vermietung. Code: ROMAN",
-    "es": "Piso de 1 dormitorio de 62 m² en la 5.ª planta en el complejo Polo Resort, Cacao Beach, Sunny Beach. A 400 m del mar. Cuota 10 €/m² al año. Acta 16: el edificio está terminado y legalizado. Para vivir, veranear o alquilar. Código: ROMAN"
    },
    "feat": {
     "bg": [
