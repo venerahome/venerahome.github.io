@@ -22,8 +22,8 @@ SKIP_FOLDERS = {"1Q_VRzpsMkoNBlYeizBo4lGqT34_GyAnP",  # Африкана (оте
 PLACE = [("КАКАО", "sunny_beach", True), ("СЛ. БЕР", "sunny_beach", False), ("СЛЪНЧ", "sunny_beach", False), ("СОЛНЕЧ", "sunny_beach", False),
          ("ВЛАС", "sveti_vlas", False), ("РАВДА", "ravda", False), ("АХЕЛОЙ", "aheloy", False), ("КОШАРИЦ", "kosharitsa", False),
          ("БУРГАС", "burgas", False), ("НЕСЕБ", "nesebar", False), ("ПОМОРИ", "pomorie", False), ("БЯЛА", "byala", False)]
-SECTION = [("СТУДИ", "st"), ("ДВУШ", "b1"), ("ТРЕШ", "b2"), ("ЧЕТЫРЕ", "big"), ("ДОМ", "house"), ("ОТЕЛ", "hotel")]
-KEYS = [("СНИЖЕН", "reduced"), ("ВСЕ НОВОЕ", "allnew"), ("НА ДВУШКУ", "to1b"), ("МОЖНО РАЗДЕЛИТЬ", "split"), ("ТОРГ", "nego"),
+SECTION = [("РАССРОЧ", "install"), ("СТУДИ", "st"), ("ДВУШ", "b1"), ("ТРЕШ", "b2"), ("ЧЕТЫРЕ", "big"), ("ДОМ", "house"), ("ОТЕЛ", "hotel")]
+KEYS = [("РАССРОЧ", "install"), ("СНИЖЕН", "reduced"), ("ВСЕ НОВОЕ", "allnew"), ("НА ДВУШКУ", "to1b"), ("МОЖНО РАЗДЕЛИТЬ", "split"), ("ТОРГ", "nego"),
         ("СУПЕР ВИД МОРЕ", "superseaview"), ("ВИД МОРЕ, ГОРЫ", "seamountain"), ("ВИД МОРЕ", "seaview"), ("ПРОСТОРН", "spacious"),
         ("СРОЧНО", "urgent"), ("НОВ ДОМ", "newbuild"), ("НОВОЕ ЗДАНИЕ", "newbuild"), ("НОВЫЙ АПТ", "newbuild"), ("ТЕПЛЫЕ ПОЛЫ", "floorheat"),
         ("ВИД БАССЕЙН", "poolview"), ("ВИД НА БАССЕЙН", "poolview"), ("НА БАССЕЙН", "poolview"), ("НОВЫЙ РЕМОНТ", "renovated"),
@@ -54,8 +54,13 @@ def fetch_rows():
         if not money(v[1]) or not section: continue
         link = r[8].hyperlink.target if len(r) > 8 and r[8].hyperlink else ""
         m = re.search(r"folders/([\w-]+)", link or "")
-        rows.append(dict(row=r[0].row, name=v[0], price=money(v[1]), place=v[3], area=v[4], feesea=v[5], act=v[6], note=v[7],
-                         label=v[8], folder=m.group(1) if m else None, section=section))
+        sec, note = section, v[7]
+        if section == "install":                       # раздел «РАССРОЧКА»: тип берём из названия
+            up = v[0].upper()
+            sec = "st" if "СТУД" in up else "b2" if "ТРЕШ" in up else "big" if "ЧЕТЫР" in up else "house" if "ДОМ" in up else "b1"
+            note = (note + " РАССРОЧКА").strip()
+        rows.append(dict(row=r[0].row, name=v[0], price=money(v[1]), place=v[3], area=v[4], feesea=v[5], act=v[6], note=note,
+                         label=v[8], folder=m.group(1) if m else None, section=sec))
     return rows
 
 def parse(r):

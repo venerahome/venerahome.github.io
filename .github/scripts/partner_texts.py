@@ -20,6 +20,7 @@ def floor_txt(f, l):
     if f in FLOOR: return FLOOR[f][l]
     return {"bg": "на " + {"1":"1-ви","2":"2-ри","3":"3-ти","4":"4-ти","5":"5-и","6":"6-и"}.get(f, f) + " етаж", "ru": f"на {f}-м этаже", "en": f"on floor {f}", "de": f"im {f}. Stock", "es": f"en la {f}.ª planta"}[l]
 FLAG = {  # (особенность в фичах, фраза в описании)
+ "install": (D("Разсрочено плащане", "Рассрочка", "Payment in instalments", "Ratenzahlung", "Pago a plazos"), D("Възможно е разсрочено плащане.", "Возможна оплата в рассрочку.", "Payment in instalments is possible.", "Ratenzahlung ist möglich.", "Es posible pagar a plazos.")),
  "reduced": (D("Намалена цена", "Цена снижена", "Price reduced", "Preis gesenkt", "Precio rebajado"), None),
  "allnew": (D("Всичко ново", "Всё новое", "Everything new", "Alles neu", "Todo nuevo"), D("Всичко в апартамента е ново.", "В квартире всё новое.", "Everything in the flat is new.", "In der Wohnung ist alles neu.", "Todo en el piso es nuevo.")),
  "split": (D("Може да се раздели", "Можно разделить", "Can be divided", "Teilbar", "Se puede dividir"), D("Площта позволява да се обособи отделна спалня.", "Площадь позволяет выделить отдельную спальню.", "The space allows a separate bedroom to be created.", "Die Fläche erlaubt ein separates Schlafzimmer.", "El espacio permite crear un dormitorio aparte.")),
