@@ -21382,6 +21382,86 @@
      "Sin cuotas"
     ]
    }
+  },
+  {
+   "code": 811001,
+   "slug": "sunny-beach-apt-811001",
+   "country": "bg",
+   "source": "partner",
+   "type": "apt",
+   "deal": "sale",
+   "status": "sale",
+   "featured": false,
+   "place": "sunny_beach",
+   "district": {
+    "bg": "Сезоны 3",
+    "ru": "Сезоны 3",
+    "en": "Sezony 3",
+    "de": "Sezony 3",
+    "es": "Sezony 3"
+   },
+   "price": 102000,
+   "area": 66,
+   "plot": null,
+   "bedrooms": 1,
+   "bathrooms": null,
+   "floor": "2",
+   "sea": 750,
+   "furnished": null,
+   "lift": null,
+   "url": null,
+   "drive": "1RhLnnRPZqbklgHcfsqhkhfHHEyXI40aC",
+   "photos": [
+    "https://lh3.googleusercontent.com/d/1WXVV3VqfkEty_0qomFjnbbWaIdRcjXGs=w1600",
+    "https://lh3.googleusercontent.com/d/1v813sf5bo2tfbGETmO1a9dSuTOlTexvE=w1600",
+    "https://lh3.googleusercontent.com/d/1l7uwsn4nBUafU265PmvhjIUwBIYuWqgQ=w1600",
+    "https://lh3.googleusercontent.com/d/1ZMxJ342fmGJM0vQTKdNwrd6qtN-zQwBw=w1600",
+    "https://lh3.googleusercontent.com/d/1pGPXYRuzuN4sIPfq6xybFaIkJs4MTCIH=w1600",
+    "https://lh3.googleusercontent.com/d/1HpNBgImiT5tP7dtTcwAWZZyJAd8Pn53f=w1600",
+    "https://lh3.googleusercontent.com/d/1k5SSKj9dVvfTxdmYqbLwKjSLyUtYZLfo=w1600",
+    "https://lh3.googleusercontent.com/d/13XIQ21xhifpStxIA3AP7hR1EZfBnOWDi=w1600"
+   ],
+   "title": {
+    "bg": "Апартамент с 1 спалня 66 м², Сезоны 3, Слънчев бряг",
+    "ru": "Квартира с 1 спальней 66 м², Сезоны 3, Солнечный берег",
+    "en": "One-bedroom flat, 66 m², Sezony 3, Sunny Beach",
+    "de": "2-Zimmer-Wohnung, 66 m², Sezony 3, Sonnenstrand",
+    "es": "Piso de 1 dormitorio, 66 m², Sezony 3, Sunny Beach"
+   },
+   "desc": {
+    "bg": "Апартамент с 1 спалня от 66 м² на 2-ри етаж в комплекс Сезоны 3, Слънчев бряг. Възможно е разсрочено плащане. 750 м до морето. Такса поддръжка 12 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Подходящ за живеене, почивка или отдаване под наем. Код: ROMAN",
+    "ru": "Квартира с 1 спальней площадью 66 м² на 2-м этаже в комплексе «Сезоны 3», Солнечный берег. Возможна оплата в рассрочку. 750 м до моря. Обслуживание 12 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Подойдёт для жизни, отдыха или сдачи в аренду. Код: ROMAN",
+    "en": "A 66 m² one-bedroom flat on floor 2 in Sezony 3, Sunny Beach. Payment in instalments is possible. 750 m to the sea. Maintenance €12/m² a year. Act 16 — the building is officially completed. Suits living in, holidays or letting. Code: ROMAN",
+    "de": "2-Zimmer-Wohnung mit 66 m² im 2. Stock in der Anlage Sezony 3, Sonnenstrand. Ratenzahlung ist möglich. 750 m zum Meer. Hausgebühr 12 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Zum Wohnen, für Urlaub oder Vermietung. Code: ROMAN",
+    "es": "Piso de 1 dormitorio de 66 m² en la 2.ª planta en el complejo Sezony 3, Sunny Beach. Es posible pagar a plazos. A 750 m del mar. Cuota 12 €/m² al año. Acta 16: el edificio está terminado y legalizado. Para vivir, veranear o alquilar. Código: ROMAN"
+   },
+   "feat": {
+    "bg": [
+     "Разсрочено плащане",
+     "750 м до морето",
+     "Акт 16"
+    ],
+    "ru": [
+     "Рассрочка",
+     "750 м до моря",
+     "Акт 16"
+    ],
+    "en": [
+     "Payment in instalments",
+     "750 m to the sea",
+     "Act 16"
+    ],
+    "de": [
+     "Ratenzahlung",
+     "750 m zum Meer",
+     "Akt 16"
+    ],
+    "es": [
+     "Pago a plazos",
+     "A 750 m del mar",
+     "Acta 16"
+    ]
+   }
   }
  ]
 }
