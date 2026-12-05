@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "places": {
   "kavala": {
    "bg": "Кавала",
@@ -14951,7 +14951,7 @@
     "de": "Fort Noks Orchid",
     "es": "Fort Noks Orchid"
    },
-   "price": 57000,
+   "price": 52500,
    "area": 36,
    "plot": null,
    "bedrooms": 0,
@@ -16499,88 +16499,6 @@
    }
   },
   {
-   "code": 810039,
-   "slug": "sunny-beach-apt-810039",
-   "country": "bg",
-   "source": "partner",
-   "type": "apt",
-   "deal": "sale",
-   "status": "sale",
-   "featured": false,
-   "place": "sunny_beach",
-   "district": {
-    "bg": "Форт Нокс Орхидея",
-    "ru": "Форт Нокс Орхидея",
-    "en": "Fort Noks Orchid",
-    "de": "Fort Noks Orchid",
-    "es": "Fort Noks Orchid"
-   },
-   "price": 90000,
-   "area": 61,
-   "plot": null,
-   "bedrooms": 1,
-   "bathrooms": null,
-   "floor": "0",
-   "sea": 900,
-   "furnished": null,
-   "lift": null,
-   "url": null,
-   "drive": "1dJNpe2sUGJtVSqh16cLdbrVPt26KfiRR",
-   "photos": [
-    "https://lh3.googleusercontent.com/d/17_rSJQdqCOLzidHBbkFsNrYlKFpAQCv9=w1600",
-    "https://lh3.googleusercontent.com/d/1Fmwe-toDgVO8XmwlrAYqnwX5P90TgyDq=w1600",
-    "https://lh3.googleusercontent.com/d/1Fffj9uMe-tISgINwbebbZRuMBr1f9yac=w1600",
-    "https://lh3.googleusercontent.com/d/1QMMRDP6qIcJPiraIQ4U_uAsMb7Ispg76=w1600",
-    "https://lh3.googleusercontent.com/d/1PW8vpCXFX2FgIRn5RK1d2U4dy7iVmthZ=w1600",
-    "https://lh3.googleusercontent.com/d/10-DHWlxQnLZxP3_BEeuFl-C-KPvPW1Rh=w1600",
-    "https://lh3.googleusercontent.com/d/1l9quvXs6h3I5c_VO4RQm2MvofLoQQirv=w1600",
-    "https://lh3.googleusercontent.com/d/1QtWzbZjGUto-pWPQ53jAR03o_Nc_zO-d=w1600",
-    "https://lh3.googleusercontent.com/d/1dXpqxPNR7XHuGMhS_eSI-O-9l90EY2s9=w1600",
-    "https://lh3.googleusercontent.com/d/1xgNsr88Oaxh3PN95g4BmDTfDSiypi6Oi=w1600"
-   ],
-   "title": {
-    "bg": "Апартамент с 1 спалня 61 м², Форт Нокс Орхидея, Слънчев бряг",
-    "ru": "Квартира с 1 спальней 61 м², Форт Нокс Орхидея, Солнечный берег",
-    "en": "One-bedroom flat, 61 m², Fort Noks Orchid, Sunny Beach",
-    "de": "2-Zimmer-Wohnung, 61 m², Fort Noks Orchid, Sonnenstrand",
-    "es": "Piso de 1 dormitorio, 61 m², Fort Noks Orchid, Sunny Beach"
-   },
-   "desc": {
-    "bg": "Апартамент с 1 спалня от 61 м² на партерен етаж в комплекс Форт Нокс Орхидея, Слънчев бряг. Има подово отопление. 900 м до морето. Такса поддръжка 14 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Подходящ за живеене, почивка или отдаване под наем. Код: ROMAN",
-    "ru": "Квартира с 1 спальней площадью 61 м² на первом этаже в комплексе «Форт Нокс Орхидея», Солнечный берег. Есть тёплые полы. 900 м до моря. Обслуживание 14 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Подойдёт для жизни, отдыха или сдачи в аренду. Код: ROMAN",
-    "en": "A 61 m² one-bedroom flat on the ground floor in Fort Noks Orchid, Sunny Beach. It has underfloor heating. 900 m to the sea. Maintenance €14/m² a year. Act 16 — the building is officially completed. Suits living in, holidays or letting. Code: ROMAN",
-    "de": "2-Zimmer-Wohnung mit 61 m² im Erdgeschoss in der Anlage Fort Noks Orchid, Sonnenstrand. Mit Fußbodenheizung. 900 m zum Meer. Hausgebühr 14 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Zum Wohnen, für Urlaub oder Vermietung. Code: ROMAN",
-    "es": "Piso de 1 dormitorio de 61 m² en planta baja en el complejo Fort Noks Orchid, Sunny Beach. Tiene suelo radiante. A 900 m del mar. Cuota 14 €/m² al año. Acta 16: el edificio está terminado y legalizado. Para vivir, veranear o alquilar. Código: ROMAN"
-   },
-   "feat": {
-    "bg": [
-     "Подово отопление",
-     "900 м до морето",
-     "Акт 16"
-    ],
-    "ru": [
-     "Тёплые полы",
-     "900 м до моря",
-     "Акт 16"
-    ],
-    "en": [
-     "Underfloor heating",
-     "900 m to the sea",
-     "Act 16"
-    ],
-    "de": [
-     "Fußbodenheizung",
-     "900 m zum Meer",
-     "Akt 16"
-    ],
-    "es": [
-     "Suelo radiante",
-     "A 900 m del mar",
-     "Acta 16"
-    ]
-   }
-  },
-  {
    "code": 810040,
    "slug": "sunny-beach-apt-810040",
    "country": "bg",
@@ -17480,93 +17398,6 @@
     ],
     "es": [
      "A 300 m del mar",
-     "Acta 16"
-    ]
-   }
-  },
-  {
-   "code": 810054,
-   "slug": "sveti-vlas-apt-810054",
-   "country": "bg",
-   "source": "partner",
-   "type": "apt",
-   "deal": "sale",
-   "status": "sale",
-   "featured": false,
-   "place": "sveti_vlas",
-   "district": {
-    "bg": "Панорама Дриймс",
-    "ru": "Панорама Дриймс",
-    "en": "Panorama Dreams",
-    "de": "Panorama Dreams",
-    "es": "Panorama Dreams"
-   },
-   "price": 104000,
-   "area": 65,
-   "plot": null,
-   "bedrooms": 1,
-   "bathrooms": null,
-   "floor": "3",
-   "sea": 150,
-   "furnished": null,
-   "lift": null,
-   "url": null,
-   "drive": "19QqRUP-M_Vn-arJOHWmfK7x8x-paIpgf",
-   "photos": [
-    "https://lh3.googleusercontent.com/d/1Q6mQndlcfUZ_UsDgGU__2bcCXwlceZmd=w1600",
-    "https://lh3.googleusercontent.com/d/1KmSpXdZKNNIf3uXxnKLrrMXKvoF_LvAF=w1600",
-    "https://lh3.googleusercontent.com/d/1WqYGIipM2ekyGAnGrP42g-cKQnbr0qqA=w1600",
-    "https://lh3.googleusercontent.com/d/1ZYMQr1rOG0Xr2yWIkQ2oE2sj319FEAay=w1600",
-    "https://lh3.googleusercontent.com/d/17__tVu27OVTTEbONdsex_fWNrv9tPHpW=w1600",
-    "https://lh3.googleusercontent.com/d/1Tc392ITIhRg8QETjsKUBtwf2hSRDfYif=w1600",
-    "https://lh3.googleusercontent.com/d/1ntG8VYzB2GBaDHB_mcNZ_NWSOEn9v9p1=w1600",
-    "https://lh3.googleusercontent.com/d/1oT7tp7_lLriZfFt2EYRrP0SfGo7ZlOHD=w1600",
-    "https://lh3.googleusercontent.com/d/1udwkb1QjpuuzAd_P8QMmNtFZ2v7viNaI=w1600",
-    "https://lh3.googleusercontent.com/d/1evmfhuR39tKTNRjN1xnPXhQAqnOoZSlR=w1600",
-    "https://lh3.googleusercontent.com/d/1K7wToqTEIYROfCQukMUq1ugPmXKrUabX=w1600",
-    "https://lh3.googleusercontent.com/d/13P7Avfl2T8eFQ9tO_Les0r9vJt9s70pK=w1600",
-    "https://lh3.googleusercontent.com/d/1G-xkK1LqNKcJjZLHiff4-yiUrC20wqBD=w1600",
-    "https://lh3.googleusercontent.com/d/1yix_DkWLkVyiZlJi871Bk6uAH1xmJrSw=w1600",
-    "https://lh3.googleusercontent.com/d/1cCTP1s5lVv7GqrOkH784D2KC_hEA3pdY=w1600"
-   ],
-   "title": {
-    "bg": "Апартамент с 1 спалня 65 м², Панорама Дриймс, Свети Влас",
-    "ru": "Квартира с 1 спальней 65 м², Панорама Дриймс, Святой Влас",
-    "en": "One-bedroom flat, 65 m², Panorama Dreams, Sveti Vlas",
-    "de": "2-Zimmer-Wohnung, 65 m², Panorama Dreams, Sveti Vlas",
-    "es": "Piso de 1 dormitorio, 65 m², Panorama Dreams, Sveti Vlas"
-   },
-   "desc": {
-    "bg": "Апартамент с 1 спалня от 65 м² на 3-ти етаж в комплекс Панорама Дриймс, Свети Влас. Прозорците гледат към басейна. 150 м до морето. Такса поддръжка 13,5 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Подходящ за живеене, почивка или отдаване под наем. Код: ROMAN",
-    "ru": "Квартира с 1 спальней площадью 65 м² на 3-м этаже в комплексе «Панорама Дриймс», Святой Влас. Окна выходят на бассейн. 150 м до моря. Обслуживание 13,5 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Подойдёт для жизни, отдыха или сдачи в аренду. Код: ROMAN",
-    "en": "A 65 m² one-bedroom flat on floor 3 in Panorama Dreams, Sveti Vlas. The windows overlook the pool. 150 m to the sea. Maintenance €13.5/m² a year. Act 16 — the building is officially completed. Suits living in, holidays or letting. Code: ROMAN",
-    "de": "2-Zimmer-Wohnung mit 65 m² im 3. Stock in der Anlage Panorama Dreams, Sveti Vlas. Die Fenster gehen zum Pool. 150 m zum Meer. Hausgebühr 13,5 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Zum Wohnen, für Urlaub oder Vermietung. Code: ROMAN",
-    "es": "Piso de 1 dormitorio de 65 m² en la 3.ª planta en el complejo Panorama Dreams, Sveti Vlas. Las ventanas dan a la piscina. A 150 m del mar. Cuota 13,5 €/m² al año. Acta 16: el edificio está terminado y legalizado. Para vivir, veranear o alquilar. Código: ROMAN"
-   },
-   "feat": {
-    "bg": [
-     "Гледка към басейна",
-     "150 м до морето",
-     "Акт 16"
-    ],
-    "ru": [
-     "Вид на бассейн",
-     "150 м до моря",
-     "Акт 16"
-    ],
-    "en": [
-     "Pool view",
-     "150 m to the sea",
-     "Act 16"
-    ],
-    "de": [
-     "Poolblick",
-     "150 m zum Meer",
-     "Akt 16"
-    ],
-    "es": [
-     "Vistas a la piscina",
-     "A 150 m del mar",
      "Acta 16"
     ]
    }
