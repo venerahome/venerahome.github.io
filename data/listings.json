@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "places": {
   "kavala": {
    "bg": "Кавала",
@@ -16757,7 +16757,7 @@
     "de": "Semiramida",
     "es": "Semiramida"
    },
-   "price": 87000,
+   "price": 85000,
    "area": 85,
    "plot": null,
    "bedrooms": 1,
