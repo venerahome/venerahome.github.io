@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-17",
  "places": {
   "kavala": {
    "bg": "Кавала",
@@ -21290,6 +21290,98 @@
     "es": [
      "Pago a plazos",
      "A 750 m del mar",
+     "Acta 16"
+    ]
+   }
+  },
+  {
+   "code": 811002,
+   "slug": "sunny-beach-apt-811002",
+   "country": "bg",
+   "source": "partner",
+   "type": "apt",
+   "deal": "sale",
+   "status": "sale",
+   "featured": false,
+   "place": "sunny_beach",
+   "district": {
+    "bg": "Какао Бийч",
+    "ru": "Какао Бич",
+    "en": "Cacao Beach",
+    "de": "Cacao Beach",
+    "es": "Cacao Beach"
+   },
+   "price": 135000,
+   "area": 100,
+   "plot": null,
+   "bedrooms": 2,
+   "bathrooms": 2,
+   "floor": null,
+   "sea": 450,
+   "furnished": null,
+   "lift": null,
+   "url": null,
+   "drive": "1PTSX-tTbJGiUd5RGvZrkdaNdkj3pxVQg",
+   "photos": [
+    "https://lh3.googleusercontent.com/d/1DF0QoVAXVuYu_LqxKLnzh4eofynHuAuS=w1600",
+    "https://lh3.googleusercontent.com/d/1wKN7ZIplh-NN7FoMdiGbMEplSNyhblVt=w1600",
+    "https://lh3.googleusercontent.com/d/1hdZVV1GWSDxZo3ZfIjQIzaCfdKegbE-o=w1600",
+    "https://lh3.googleusercontent.com/d/1vBFxc_D1Yq9ElnKskz-K3eYF0bS_ITf1=w1600",
+    "https://lh3.googleusercontent.com/d/1EScQ_MFoo0Rlat-n_xHvQ4N8b_m8gvHK=w1600",
+    "https://lh3.googleusercontent.com/d/1_Qw-CdDFoz0YN60s8MbgdjB8SPirlEBD=w1600",
+    "https://lh3.googleusercontent.com/d/1bdn5AK2F94wxwpALSfmrFSFHwfHE_J52=w1600",
+    "https://lh3.googleusercontent.com/d/16RW0TV1LElFhhLIPPNT1onltmB4GWt3l=w1600",
+    "https://lh3.googleusercontent.com/d/1r2AHfu8jV7eDlWYhkOACfaqAtmA5pTOO=w1600",
+    "https://lh3.googleusercontent.com/d/1A_6_K6WpW46tmfg-OKX7oIvZAMPEq4_m=w1600",
+    "https://lh3.googleusercontent.com/d/10Mzw2VBPxHspWNLH4rTfQZV2bbrw2pdi=w1600",
+    "https://lh3.googleusercontent.com/d/1TnPgi6NHR_OeJTE_BKEedE5ZIEyV8XoU=w1600",
+    "https://lh3.googleusercontent.com/d/1G8OtkfZaeBT3lG1pEU22dmi0Fd0AQkoo=w1600",
+    "https://lh3.googleusercontent.com/d/1QyvphG7PH22Y44BMCjSHltpeLtgjIvaa=w1600",
+    "https://lh3.googleusercontent.com/d/1Ha3OfkkZNuH7z_orREjyVFpfcXR3Y7vQ=w1600"
+   ],
+   "title": {
+    "bg": "Апартамент с 2 спални 100 м², Каса Дел Сол, Слънчев бряг",
+    "ru": "Квартира с 2 спальнями 100 м², Каса Дел Сол, Солнечный берег",
+    "en": "Two-bedroom flat, 100 m², Kasa Del Sol, Sunny Beach",
+    "de": "3-Zimmer-Wohnung, 100 m², Kasa Del Sol, Sonnenstrand",
+    "es": "Piso de 2 dormitorios, 100 m², Kasa Del Sol, Sunny Beach"
+   },
+   "desc": {
+    "bg": "Апартамент с 2 спални от 100 м² на последния етаж в комплекс Каса Дел Сол, Какао Бийч, Слънчев бряг. Прозорците гледат към басейна. 450 м до морето. Такса поддръжка 12 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Достатъчно място за семейство — за живеене или почивка. Код: ROMAN",
+    "ru": "Квартира с 2 спальнями площадью 100 м² на последнем этаже в комплексе «Каса Дел Сол», Какао Бич, Солнечный берег. Окна выходят на бассейн. 450 м до моря. Обслуживание 12 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Достаточно места для семьи — для жизни или отдыха. Код: ROMAN",
+    "en": "A 100 m² two-bedroom flat on the top floor in Kasa Del Sol, Cacao Beach, Sunny Beach. The windows overlook the pool. 450 m to the sea. Maintenance €12/m² a year. Act 16 — the building is officially completed. Room for a family — to live in or for holidays. Code: ROMAN",
+    "de": "3-Zimmer-Wohnung mit 100 m² im obersten Stock in der Anlage Kasa Del Sol, Cacao Beach, Sonnenstrand. Die Fenster gehen zum Pool. 450 m zum Meer. Hausgebühr 12 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Platz für eine Familie – zum Wohnen oder Urlauben. Code: ROMAN",
+    "es": "Piso de 2 dormitorios de 100 m² en la última planta en el complejo Kasa Del Sol, Cacao Beach, Sunny Beach. Las ventanas dan a la piscina. A 450 m del mar. Cuota 12 €/m² al año. Acta 16: el edificio está terminado y legalizado. Espacio para una familia: para vivir o veranear. Código: ROMAN"
+   },
+   "feat": {
+    "bg": [
+     "Гледка към басейна",
+     "2 бани",
+     "450 м до морето",
+     "Акт 16"
+    ],
+    "ru": [
+     "Вид на бассейн",
+     "2 санузла",
+     "450 м до моря",
+     "Акт 16"
+    ],
+    "en": [
+     "Pool view",
+     "2 bathrooms",
+     "450 m to the sea",
+     "Act 16"
+    ],
+    "de": [
+     "Poolblick",
+     "2 Bäder",
+     "450 m zum Meer",
+     "Akt 16"
+    ],
+    "es": [
+     "Vistas a la piscina",
+     "2 baños",
+     "A 450 m del mar",
      "Acta 16"
     ]
    }
