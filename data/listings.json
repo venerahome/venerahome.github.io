@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "places": {
   "kavala": {
    "bg": "Кавала",
@@ -15416,94 +15416,6 @@
     ],
     "es": [
      "A 350 m del mar",
-     "Acta 16"
-    ]
-   }
-  },
-  {
-   "code": 810021,
-   "slug": "sveti-vlas-apt-810021",
-   "country": "bg",
-   "source": "partner",
-   "type": "apt",
-   "deal": "sale",
-   "status": "sale",
-   "featured": false,
-   "place": "sveti_vlas",
-   "district": {
-    "bg": "Грийн Форт",
-    "ru": "Грийн Форт",
-    "en": "Green Fort",
-    "de": "Green Fort",
-    "es": "Green Fort"
-   },
-   "price": 65000,
-   "area": 50,
-   "plot": null,
-   "bedrooms": 0,
-   "bathrooms": null,
-   "floor": "2",
-   "sea": 200,
-   "furnished": null,
-   "lift": null,
-   "url": null,
-   "drive": "1qzHGoOolxc_dmH-jw8FjD00hzT_78k2o",
-   "photos": [
-    "https://lh3.googleusercontent.com/d/1jMoFlbwBSus7dB3lDVjpCMwKCexNYnWU=w1600",
-    "https://lh3.googleusercontent.com/d/1YEXpkNoX3tQQ-r5hbMqtdTlek8_pOBiG=w1600",
-    "https://lh3.googleusercontent.com/d/1Ck38Cz3TDjAGfz-VebfwGNTp6e9l96L8=w1600",
-    "https://lh3.googleusercontent.com/d/1maePwbeEwT0DuX7X2_IWJ3Nrp_UywZQr=w1600",
-    "https://lh3.googleusercontent.com/d/14Sgc9N-Gsg7yQ6F2uZh9wbzICOUurIRt=w1600",
-    "https://lh3.googleusercontent.com/d/1VqolQGlbabboGMCrF1XQ5ihsQJK0Cw8u=w1600",
-    "https://lh3.googleusercontent.com/d/1g6iBM_k_8vq7MoD_uCfrZQysElozU5WQ=w1600",
-    "https://lh3.googleusercontent.com/d/1_y-JSQgi5TTANjK7OmYGOZ9_TNN6lCQt=w1600",
-    "https://lh3.googleusercontent.com/d/10uRF_Wssb8B9fj1NzeDuV6Oyl-9DvPnP=w1600",
-    "https://lh3.googleusercontent.com/d/15eNVhCjxytCvABUPtSmJDz-N8geGEhQU=w1600",
-    "https://lh3.googleusercontent.com/d/1DocPAomeWPwZ5gysoald0GGrlWFX_Uo3=w1600"
-   ],
-   "title": {
-    "bg": "Студио 50 м², Грийн Форт, Свети Влас",
-    "ru": "Студия 50 м², Грийн Форт, Святой Влас",
-    "en": "Studio, 50 m², Green Fort, Sveti Vlas",
-    "de": "Studio, 50 m², Green Fort, Sveti Vlas",
-    "es": "Estudio, 50 m², Green Fort, Sveti Vlas"
-   },
-   "desc": {
-    "bg": "Студио от 50 м² на 2-ри етаж в комплекс Грийн Форт, Свети Влас. Площта позволява да се обособи отделна спалня. 200 м до морето. Такса поддръжка 14,5 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Удобен вариант за почивка или за отдаване под наем през сезона. Код: ROMAN",
-    "ru": "Студия площадью 50 м² на 2-м этаже в комплексе «Грийн Форт», Святой Влас. Площадь позволяет выделить отдельную спальню. 200 м до моря. Обслуживание 14,5 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Удобный вариант для отдыха или сдачи в аренду в сезон. Код: ROMAN",
-    "en": "A 50 m² studio on floor 2 in Green Fort, Sveti Vlas. The space allows a separate bedroom to be created. 200 m to the sea. Maintenance €14.5/m² a year. Act 16 — the building is officially completed. A handy choice for holidays or seasonal letting. Code: ROMAN",
-    "de": "Studio mit 50 m² im 2. Stock in der Anlage Green Fort, Sveti Vlas. Die Fläche erlaubt ein separates Schlafzimmer. 200 m zum Meer. Hausgebühr 14,5 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Ideal für Urlaub oder Saisonvermietung. Code: ROMAN",
-    "es": "Estudio de 50 m² en la 2.ª planta en el complejo Green Fort, Sveti Vlas. El espacio permite crear un dormitorio aparte. A 200 m del mar. Cuota 14,5 €/m² al año. Acta 16: el edificio está terminado y legalizado. Una buena opción para vacaciones o alquiler de temporada. Código: ROMAN"
-   },
-   "feat": {
-    "bg": [
-     "Може да се раздели",
-     "Цена по договаряне",
-     "200 м до морето",
-     "Акт 16"
-    ],
-    "ru": [
-     "Можно разделить",
-     "Возможен торг",
-     "200 м до моря",
-     "Акт 16"
-    ],
-    "en": [
-     "Can be divided",
-     "Price negotiable",
-     "200 m to the sea",
-     "Act 16"
-    ],
-    "de": [
-     "Teilbar",
-     "Preis verhandelbar",
-     "200 m zum Meer",
-     "Akt 16"
-    ],
-    "es": [
-     "Se puede dividir",
-     "Precio negociable",
-     "A 200 m del mar",
      "Acta 16"
     ]
    }
