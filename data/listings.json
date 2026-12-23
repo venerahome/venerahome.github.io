@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "places": {
   "kavala": {
    "bg": "Кавала",
@@ -15667,93 +15667,6 @@
    }
   },
   {
-   "code": 810026,
-   "slug": "sunny-beach-apt-810026",
-   "country": "bg",
-   "source": "partner",
-   "type": "apt",
-   "deal": "sale",
-   "status": "sale",
-   "featured": false,
-   "place": "sunny_beach",
-   "district": {
-    "bg": "Гербер 3",
-    "ru": "Гербер 3",
-    "en": "Gerber 3",
-    "de": "Gerber 3",
-    "es": "Gerber 3"
-   },
-   "price": 71000,
-   "area": 50,
-   "plot": null,
-   "bedrooms": 1,
-   "bathrooms": null,
-   "floor": "2",
-   "sea": 500,
-   "furnished": null,
-   "lift": null,
-   "url": null,
-   "drive": "1JX_epD7WSkVMqlVHJ0U1HhKnOfQd57l8",
-   "photos": [
-    "https://lh3.googleusercontent.com/d/19mcn8kD7KMRjjBFaydI-N1AfBrlsk7-I=w1600",
-    "https://lh3.googleusercontent.com/d/1tqzrxHsdMmBMNo_u9NkES95cPEpx23fb=w1600",
-    "https://lh3.googleusercontent.com/d/1zKZkjTP-CSJ1wL0PuL5SnQMy74ICQ9Au=w1600",
-    "https://lh3.googleusercontent.com/d/1pXk78uW6sVPQEX1QmutmsCR3W9EkFss-=w1600",
-    "https://lh3.googleusercontent.com/d/144dSHrkF7AVm-qIXi68NGEVic5j7B-Xr=w1600",
-    "https://lh3.googleusercontent.com/d/1e6GpJLvY1R3otMRe4vcb0KjN7kXUscSh=w1600",
-    "https://lh3.googleusercontent.com/d/1kzprBUwEUSFL1_X7vZlFEsmnPQYiJS-T=w1600",
-    "https://lh3.googleusercontent.com/d/1mrEALYwP2X-CU29_wo8kkve2AMIb57gi=w1600",
-    "https://lh3.googleusercontent.com/d/14nBpLAl4ycv_6jA55uQqzExfsVHjSQX9=w1600",
-    "https://lh3.googleusercontent.com/d/1KAslqdlzPH-e2NN3hmfNJsGTXJ3Z0LQm=w1600",
-    "https://lh3.googleusercontent.com/d/1NUeHsad1tSIx20RMhWCJW_-w-k3Pt7cl=w1600",
-    "https://lh3.googleusercontent.com/d/1XD8yHwqO-uF6zOchIjTRs3u_rW1FaNeT=w1600",
-    "https://lh3.googleusercontent.com/d/1Z36hJnQo1NEUUNDXDYRCg6xdGpABhKRW=w1600",
-    "https://lh3.googleusercontent.com/d/12PT2exvWUp4NTCYNBYVJNJYssbEN00z1=w1600",
-    "https://lh3.googleusercontent.com/d/1Y2rxta9otaFPBslk4FpJaLaD0Lk8rVGv=w1600"
-   ],
-   "title": {
-    "bg": "Апартамент с 1 спалня 50 м², Гербер 3, Слънчев бряг",
-    "ru": "Квартира с 1 спальней 50 м², Гербер 3, Солнечный берег",
-    "en": "One-bedroom flat, 50 m², Gerber 3, Sunny Beach",
-    "de": "2-Zimmer-Wohnung, 50 m², Gerber 3, Sonnenstrand",
-    "es": "Piso de 1 dormitorio, 50 m², Gerber 3, Sunny Beach"
-   },
-   "desc": {
-    "bg": "Апартамент с 1 спалня от 50 м² на 2-ри етаж в комплекс Гербер 3, Слънчев бряг. 500 м до морето. Такса поддръжка 12 €/м² годишно. Акт 16 — сградата е въведена в експлоатация. Подходящ за живеене, почивка или отдаване под наем. Код: ROMAN",
-    "ru": "Квартира с 1 спальней площадью 50 м² на 2-м этаже в комплексе «Гербер 3», Солнечный берег. 500 м до моря. Обслуживание 12 €/м² в год. Акт 16 — дом сдан в эксплуатацию. Подойдёт для жизни, отдыха или сдачи в аренду. Код: ROMAN",
-    "en": "A 50 m² one-bedroom flat on floor 2 in Gerber 3, Sunny Beach. 500 m to the sea. Maintenance €12/m² a year. Act 16 — the building is officially completed. Suits living in, holidays or letting. Code: ROMAN",
-    "de": "2-Zimmer-Wohnung mit 50 m² im 2. Stock in der Anlage Gerber 3, Sonnenstrand. 500 m zum Meer. Hausgebühr 12 €/m² pro Jahr. Akt 16 – das Gebäude ist abgenommen. Zum Wohnen, für Urlaub oder Vermietung. Code: ROMAN",
-    "es": "Piso de 1 dormitorio de 50 m² en la 2.ª planta en el complejo Gerber 3, Sunny Beach. A 500 m del mar. Cuota 12 €/m² al año. Acta 16: el edificio está terminado y legalizado. Para vivir, veranear o alquilar. Código: ROMAN"
-   },
-   "feat": {
-    "bg": [
-     "Просторен",
-     "500 м до морето",
-     "Акт 16"
-    ],
-    "ru": [
-     "Просторная",
-     "500 м до моря",
-     "Акт 16"
-    ],
-    "en": [
-     "Spacious",
-     "500 m to the sea",
-     "Act 16"
-    ],
-    "de": [
-     "Geräumig",
-     "500 m zum Meer",
-     "Akt 16"
-    ],
-    "es": [
-     "Amplio",
-     "A 500 m del mar",
-     "Acta 16"
-    ]
-   }
-  },
-  {
    "code": 810027,
    "slug": "sunny-beach-apt-810027",
    "country": "bg",
@@ -15770,7 +15683,7 @@
     "de": "Ohrid",
     "es": "Ohrid"
    },
-   "price": 72000,
+   "price": 67000,
    "area": 76,
    "plot": null,
    "bedrooms": 1,
